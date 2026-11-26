@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I am Kunal Thakur!
 
-<!--
-**kunalthakur53911-sys/kunalthakur53911-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Graduating in 2029).
+- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python.
+- Interested in: Artificial Intelligence, Machine Learning, and Software Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python (Beginner), Bash / Shell Scripting |
+| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
+| Concepts | File Systems, Process Management, REST APIs, Markdown |
+
+## Featured Projects
+
+- [CSE103 Lab 3 – GitHub Repository](https://github.com/kunalthakur53911-sys/cd-cse103_lab-LAB3-my_first_repo)
+
+  Git workflows, API interaction, and Markdown documentation.
+
+- Arduino Automatic Obstacle Avoiding Robot
+
+  An Arduino-based robot that detects obstacles and changes direction automatically.
+
+## Currently Working On
+
+- Improving Python programming skills.
+- Learning Linux commands and shell scripting.
+- Building practical projects and developing problem-solving skills.
+
+## Connect With Me
+
+- **GitHub:** https://github.com/kunalthakur53911-sys
+- **LinkedIn:** https://www.linkedin.com/in/kunal-thakur-89b808414/
+- **Email:** [Enter your college email address]
